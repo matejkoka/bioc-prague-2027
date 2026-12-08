@@ -26,6 +26,10 @@ This course shows how to use Bioconductor packages to analyse bulk RNA-seq data:
 
 For future developers: developing and contributing Bioconductor software.
 
+Participants learn to develop an R package for manipulating biological sequences (DNA and RNA) following Bioconductor's guidelines, with a strong focus on object-oriented programming with S4 classes. Topics: version control, R package structure, documenting code, unit tests, S4, adding C++/Rust code, benchmarking and writing vignettes.
+
+**Prerequisites:** familiarity with R (base syntax, vectors, matrices, data.frames, lists, functions). Knowledge of biological sequences, reproducible research, vignettes (Rmd) and object-oriented development is beneficial but not expected.
+
 ## Instructors
 
 - Mike Love, UNC at Chapel Hill
