@@ -18,7 +18,8 @@ body {
 a { color: var(--blue); }
 
 .hero { background: #fff; padding: 64px 0 48px; border-bottom: 4px solid var(--blue); }
-.eyebrow { color: var(--blue); font-weight: 600; margin: 0 0 8px; }
+.eyebrow { color: var(--blue); font-weight: 600; font-size: 1.3rem; line-height: 1.4; margin: 0 0 10px; }
+@media (max-width: 520px) { .eyebrow { font-size: 1.05rem; } }
 h1 { color: var(--navy); font-size: 2.6rem; line-height: 1.15; margin: 0 0 12px; }
 .lead { font-size: 1.2rem; max-width: 640px; }
 .btn {
