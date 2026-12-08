@@ -67,5 +67,5 @@ footer { margin-top: 48px; padding: 24px 0; background: var(--navy); color: #cfd
 img.avatar { display: block; width: 120px; height: 120px; object-fit: cover; object-position: center 20%; border-radius: 50%; border: 4px solid var(--green); margin: 0 auto 12px; background: #fff; }
 
 .hero-grid { display: flex; align-items: center; gap: 32px; }
-.hero-logo { width: 150px; height: auto; flex: none; }
+.hero-logo { width: 120px; height: auto; flex: none; }
 @media (max-width: 600px) { .hero-grid { flex-direction: column; align-items: flex-start; } .hero-logo { width: 110px; } .banner img { height: 200px; } }
