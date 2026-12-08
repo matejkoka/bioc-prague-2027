@@ -70,3 +70,6 @@ img.avatar { display: block; width: 120px; height: 120px; object-fit: cover; obj
 .hero-logo { width: 120px; height: auto; flex: none; }
 @media (max-width: 600px) { .hero-grid { flex-direction: column; align-items: flex-start; } .hero-logo { width: 110px; } .banner img { height: 200px; } }
 img.avatar[src$="FAS.jpeg"] { object-position: center 70%; }
+
+.logos { gap: 24px; justify-content: space-between; }
+.logos img.logo-bioc { height: 56px; }
