@@ -1,6 +1,6 @@
 # Bioconductor workshop in Prague
 
-**17–19 February 2027 · 9:00–17:00 · First Faculty of Medicine, Charles University, Prague**
+**17–19 February 2027 · 9:00–17:00 · First Faculty of Medicine, Charles University, Dept. of Medical Biochemistry and Laboratory Diagnostics, Prague**
 
 **Where:** 3rd floor, Kateřinská 32, 121 00 Prague, Bulk RNA-seq workshop in room 3.073, Developers workshop in room 3.074.
 
