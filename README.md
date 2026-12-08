@@ -32,10 +32,11 @@ Participants learn to develop an R package for manipulating biological sequences
 
 ## Instructors
 
-- Mike Love, UNC at Chapel Hill
-- Robert Ivánek, University of Basel
+- Athimed El Taher, University of Basel
 - Fabrício Almeida da Silva, Ghent University
 - Laurent Gatto, UCLouvain
+- Mike Love, UNC at Chapel Hill
+- Robert Ivánek, University of Basel
 
 ## Publishing the website
 
