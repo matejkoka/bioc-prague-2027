@@ -81,10 +81,10 @@ img.avatar[src$="FAS.jpeg"] { object-position: center 70%; }
 .btn-apply { background: #2f6db5; }
 .btn-disabled { background: #8a97a6; cursor: default; }
 .apply-box { background: #fff; border: 2px solid var(--blue); border-radius: 12px; padding: 20px 24px; }
-.apply-lead { font-size: 1.2rem; color: var(--navy); margin-top: 0; }
+.apply-lead { font-size: 1.35rem; line-height: 1.45; color: var(--navy); margin-top: 0; }
 
 .contact { display: flex; align-items: center; gap: 20px; margin-top: 22px; padding-top: 18px; border-top: 1px solid #cfdceb; }
-.contact img.avatar { margin: 0; flex: none; object-position: center 72%; }
+.contact img.avatar { margin: 0; flex: none; object-position: center; }
 .contact p { margin: 0; }
 .contact .contact-title { font-weight: 700; color: var(--navy); margin-bottom: 6px; }
 @media (max-width: 520px) { .contact { flex-direction: column; text-align: center; } }
