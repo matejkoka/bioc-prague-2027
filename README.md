@@ -2,18 +2,18 @@
 
 **17–19 February 2027 · 9:00–17:00 · First Faculty of Medicine, Charles University, Prague**
 
-**Where:** Kateřinská 32, Prague, Workshop 1 in room 3.073, Workshop 2 in room 3.074.
+**Where:** Kateřinská 32, Prague, Bulk RNA-seq workshop in room 3.073, Developers workshop in room 3.074.
 
 Two workshops on Bioconductor:
 
 | Workshop | Topic | Materials |
 |---|---|---|
-| 1 | **Bulk RNA-seq Data Analysis in Bioconductor**: bulk RNA-seq, tidyomics and Bioconductor in general | [materials/workshop1-bulk-rnaseq](materials/workshop1-bulk-rnaseq/) |
-| 2 | **Bioconductor Developers Workshop**: developing and contributing Bioconductor software | [materials/workshop2-developers](materials/workshop2-developers/) |
+| Bulk RNA-seq | **Bulk RNA-seq Data Analysis in Bioconductor**: bulk RNA-seq, tidyomics and Bioconductor in general | [materials/workshop1-bulk-rnaseq](materials/workshop1-bulk-rnaseq/) |
+| Developers | **Bioconductor Developers Workshop**: developing and contributing Bioconductor software | [materials/workshop2-developers](materials/workshop2-developers/) |
 
 Website: `https://<your-username>.github.io/<repo-name>/` (after enabling GitHub Pages, see below)
 
-## Workshop 1: Bulk RNA-seq Data Analysis in Bioconductor
+## Bulk RNA-seq workshop: Bulk RNA-seq Data Analysis in Bioconductor
 
 This course shows how to use Bioconductor packages to analyse bulk RNA-seq data: importing and annotating quantified data in R, exploratory analysis and quality control, differential expression analysis and gene set enrichment analysis.
 
@@ -22,7 +22,7 @@ This course shows how to use Bioconductor packages to analyse bulk RNA-seq data:
 
 **Prerequisites:** familiarity with R. No prior Bioconductor knowledge is needed; learning it is the goal of the workshop.
 
-## Workshop 2: Bioconductor Developers Workshop
+## Developers workshop: Bioconductor Developers Workshop
 
 For future developers: developing and contributing Bioconductor software.
 
