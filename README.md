@@ -37,14 +37,6 @@ Participants learn to develop an R package for manipulating biological sequences
 - Fabrício Almeida da Silva, Ghent University
 - Laurent Gatto, UCLouvain
 
-## Continue the course
-
-This repository is meant to outlive the workshop.
-
-- **Learn on your own:** work through the [materials](materials/).
-- **Improve the materials:** see [CONTRIBUTING.md](CONTRIBUTING.md). Issues and pull requests are welcome.
-- **Run your own edition:** fork this repository or click *Use this template* (enable it in Settings), then adapt it.
-
 ## Publishing the website
 
 1. Push this repository to GitHub.
