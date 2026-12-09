@@ -46,8 +46,8 @@ h3 { color: var(--navy); margin-top: 0; }
 #workshop-1 .card { border-color: #b7d8c5; }
 #workshop-2 .card { border-color: #c9dba8; }
 
-.people { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-.person { background: #fff; border: 1px solid #cfdceb; border-radius: 12px; padding: 20px; text-align: center; }
+.people { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.person { background: #fff; border: 1px solid #cfdceb; border-radius: 12px; padding: 16px 10px; text-align: center; }
 .person strong { display: block; color: var(--navy); }
 .person span { color: #555; font-size: 0.95rem; }
 .avatar {
