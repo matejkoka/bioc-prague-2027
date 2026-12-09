@@ -34,7 +34,7 @@ Participants learn to develop an R package for manipulating biological sequences
 
 - Mike Love, UNC at Chapel Hill
 - Robert Ivánek, University of Basel
-- Fabrício Almeida da Silva, Ghent University
+- Fabrício Almeida-Silva, Ghent University
 - Laurent Gatto, UCLouvain
 
 ## Publishing the website
